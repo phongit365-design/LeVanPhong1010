@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập jQuery cơ bản</title>
+
+    <!-- Import jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body{
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        h2{
+            color: darkblue;
+        }
+
+        #content{
+            width: 300px;
+            padding: 20px;
+            background: lightblue;
+            border: 2px solid blue;
+            margin-top: 20px;
+        }
+
+        button{
+            padding: 10px 20px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Bài tập jQuery Ẩn / Hiện nội dung</h2>
+
+    <!-- Các nút điều khiển -->
+    <button id="btnHide">Ẩn nội dung</button>
+    <button id="btnShow">Hiện nội dung</button>
+    <button id="btnToggle">Ẩn / Hiện</button>
+
+    <!-- Khối nội dung -->
+    <div id="content">
+        <h3>Thông báo</h3>
+        <p>
+            Đây là nội dung được điều khiển bằng jQuery.
+        </p>
+    </div>
+
+    <script>
+
+        // Chờ DOM load xong
+        $(document).ready(function(){
+
+            // Nút Ẩn
+            $("#btnHide").click(function(){
+                $("#content").hide();
+            });
+
+            // Nút Hiện
+            $("#btnShow").click(function(){
+                $("#content").show();
+            });
+
+            // Nút Toggle
+            $("#btnToggle").click(function(){
+                $("#content").toggle();
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
